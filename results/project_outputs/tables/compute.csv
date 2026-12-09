@@ -1,0 +1,13 @@
+block,seconds,device,mode
+B1,0.0,Tesla T4,FULL_PAPER_RUN
+B2_datasets,0.0,Tesla T4,FULL_PAPER_RUN
+B3_load,56.3,Tesla T4,FULL_PAPER_RUN
+B4_r2fs_check,130.0,Tesla T4,FULL_PAPER_RUN
+B4,0.0,Tesla T4,FULL_PAPER_RUN
+B5,0.0,Tesla T4,FULL_PAPER_RUN
+B7_ladder,11361.7,Tesla T4,FULL_PAPER_RUN
+B8_tests,9927.9,Tesla T4,FULL_PAPER_RUN
+B9_smote,2475.8,Tesla T4,FULL_PAPER_RUN
+B10_rules_sweep_days_labels,5895.6,Tesla T4,FULL_PAPER_RUN
+B11_latency,75.8,Tesla T4,FULL_PAPER_RUN
+B12_gates,103.4,Tesla T4,FULL_PAPER_RUN

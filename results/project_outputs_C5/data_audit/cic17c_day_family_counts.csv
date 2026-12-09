@@ -1,0 +1,20 @@
+day,fam,flows
+Friday,BENIGN,292903
+Friday,Bot,738
+Friday,DDoS,95123
+Friday,PortScan,159151
+Monday,BENIGN,371749
+Thursday,BENIGN,362146
+Thursday,Infiltration,32
+Thursday,Web Attack - Brute Force,151
+Thursday,Web Attack - Sql Injection,12
+Thursday,Web Attack - XSS,27
+Tuesday,BENIGN,315050
+Tuesday,FTP-Patator,3973
+Tuesday,SSH-Patator,2980
+Wednesday,BENIGN,324989
+Wednesday,DoS GoldenEye,7567
+Wednesday,DoS Hulk,158469
+Wednesday,DoS Slowhttptest,1742
+Wednesday,DoS slowloris,4001
+Wednesday,Heartbleed,11

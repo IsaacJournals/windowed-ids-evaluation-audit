@@ -1,0 +1,3 @@
+dataset,M1_met,M2_evaluable,M2_met,H4M_holds,auc_slope,auc_ci,ba_slope,ba_ci,m2_f1_slope,m2_ci,m2_valid_seeds,n_seeds_m1,families_support
+cic17,False,True,False,False,-0.0959461755671969,-0.2437 to +0.0518,-0.14199836950077555,-0.2247 to -0.0593,-0.005683032398190508,-0.0306 to +0.0192,5.0,5.0,Bot;DDoS;FTP-Patator;PortScan;SSH-Patator
+unsw,False,True,False,False,0.00020299582804827448,+0.0001 to +0.0003,0.001629288171337721,+0.0012 to +0.0021,0.004029955541807728,+0.0019 to +0.0062,5.0,5.0,Analysis;Backdoor;DoS;Exploits;Fuzzers;Generic;Reconnaissance;Shellcode

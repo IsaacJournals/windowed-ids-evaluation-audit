@@ -1,0 +1,11 @@
+dataset,seed,blocks,n_families_support,families_support,valid,min_windows_per_family
+cic17,0,60;300;900;1800;3600,5,Bot;DDoS;FTP-Patator;PortScan;SSH-Patator,True,Bot:91;DDoS:7701;FTP-Patator:154;PortScan:6520;SSH-Patator:412
+cic17,1,60;300;900;1800;3600,5,Bot;DDoS;FTP-Patator;PortScan;SSH-Patator,True,Bot:83;DDoS:7412;FTP-Patator:146;PortScan:6174;SSH-Patator:405
+cic17,2,60;300;900;1800;3600,5,Bot;DDoS;FTP-Patator;PortScan;SSH-Patator,True,Bot:87;DDoS:7610;FTP-Patator:156;PortScan:6445;SSH-Patator:395
+cic17,3,60;300;900;1800;3600,5,Bot;DDoS;FTP-Patator;PortScan;SSH-Patator,True,Bot:70;DDoS:7454;FTP-Patator:141;PortScan:3756;SSH-Patator:411
+cic17,4,60;300;900;1800;3600,5,Bot;DDoS;FTP-Patator;PortScan;SSH-Patator,True,Bot:64;DDoS:7242;FTP-Patator:156;PortScan:6065;SSH-Patator:436
+unsw,0,60;300;900;1800;3600,8,Analysis;Backdoor;DoS;Exploits;Fuzzers;Generic;Reconnaissance;Shellcode,True,Analysis:188;Backdoor:179;DoS:1364;Exploits:3295;Fuzzers:1738;Generic:14910;Reconnaissance:1070;Shellcode:105
+unsw,1,60;300;900;1800;3600,8,Analysis;Backdoor;DoS;Exploits;Fuzzers;Generic;Reconnaissance;Shellcode,True,Analysis:172;Backdoor:175;DoS:1103;Exploits:3043;Fuzzers:1510;Generic:16319;Reconnaissance:941;Shellcode:110
+unsw,2,60;300;900;1800;3600,8,Analysis;Backdoor;DoS;Exploits;Fuzzers;Generic;Reconnaissance;Shellcode,True,Analysis:167;Backdoor:151;DoS:1127;Exploits:3252;Fuzzers:1615;Generic:14902;Reconnaissance:986;Shellcode:97
+unsw,3,60;300;900;1800;3600,8,Analysis;Backdoor;DoS;Exploits;Fuzzers;Generic;Reconnaissance;Shellcode,True,Analysis:172;Backdoor:171;DoS:1222;Exploits:3089;Fuzzers:1547;Generic:14988;Reconnaissance:973;Shellcode:88
+unsw,4,60;300;900;1800;3600,8,Analysis;Backdoor;DoS;Exploits;Fuzzers;Generic;Reconnaissance;Shellcode,True,Analysis:178;Backdoor:175;DoS:1334;Exploits:3281;Fuzzers:1635;Generic:15495;Reconnaissance:960;Shellcode:101

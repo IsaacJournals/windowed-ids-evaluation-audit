@@ -1,0 +1,7 @@
+# C5 pre-declared readout (written before any control result; descriptive, exploratory, no multiplicity adjustment)
+Reference values come from the saved FULL arms (p17-v2.4) of the same dataset, rung, model and seed: M_off and M_flow (macro-F1, last-flow rule, threshold 0.5).
+For every control arm A the descriptive quantity is the share of the flow-versus-off gap that the arm reproduces: share(A) = (M_A - M_off) / (M_flow - M_off), mean over seeds, with the seed range.
+Reading bands (chosen before the run, descriptive only): share >= 0.5 'large part of the gap', 0.2 to 0.5 'moderate part', < 0.2 'small part'. A band is not a test and not a decision rule.
+Sequential contrasts: off_unw - off (class weights); off_slice - off (slice); us_slice - off_slice (undersampling, given the slice); flow_ownrand - us_slice (synthetic flows with random positions); flow_seedpos - flow_ownrand (insertion position); flow_full - flow_ownrand (slice under SMOTE).
+Reproduction check: off_repro and flow_repro against the saved FULL values of the same seed; differences are reported, not tested (GPU non-determinism is possible).
+Interpretation limits: one architecture pair, two datasets, five seeds, two rungs; arms differ from the base protocol in the way stated; no claim is made about SMOTE in general. A coverage explanation is supported only if a dataset-level slice coverage table (job_177) shows families missing from the slice and the per-family recall of C4a shows the loss concentrated there.

@@ -1,0 +1,191 @@
+dataset,rung,seed,family,train_flows_all,train_flows_slice,share_of_family_flows_in_slice,test_windows,absent_from_slice,under_100_in_slice
+cic17,R0,0,Bot,1484,1484,1.0,482,False,False
+cic17,R0,0,DDoS,96048,0,0.0,31979,True,True
+cic17,R0,0,DoS Hulk,173131,0,0.0,57942,True,True
+cic17,R0,0,DoS Slowhttptest,4141,0,0.0,1358,True,True
+cic17,R0,0,DoS slowloris,4329,0,0.0,1467,True,True
+cic17,R0,0,FTP-Patator,5973,0,0.0,1965,True,True
+cic17,R0,0,PortScan,119220,46269,0.3880976346250629,39710,False,False
+cic17,R0,0,SSH-Patator,4371,0,0.0,1526,True,True
+cic17,R0,0,Web Attack - Brute Force,1141,0,0.0,366,True,True
+cic17,R0,0,Web Attack - XSS,483,0,0.0,169,True,True
+cic17,R0,1,Bot,1473,0,0.0,493,True,True
+cic17,R0,1,DDoS,96230,0,0.0,31797,True,True
+cic17,R0,1,DoS Hulk,173150,143953,0.8313774184233323,57923,False,False
+cic17,R0,1,DoS Slowhttptest,4153,0,0.0,1346,True,True
+cic17,R0,1,DoS slowloris,4361,2,0.00045861041045631735,1435,False,True
+cic17,R0,1,FTP-Patator,5933,0,0.0,2005,True,True
+cic17,R0,1,PortScan,119245,0,0.0,39685,True,True
+cic17,R0,1,SSH-Patator,4417,0,0.0,1480,True,True
+cic17,R0,1,Web Attack - Brute Force,1124,0,0.0,383,True,True
+cic17,R0,1,Web Attack - XSS,482,0,0.0,170,True,True
+cic17,R0,2,Bot,1494,1494,1.0,472,False,False
+cic17,R0,2,DDoS,95793,0,0.0,32234,True,True
+cic17,R0,2,DoS Hulk,173252,0,0.0,57821,True,True
+cic17,R0,2,DoS Slowhttptest,4112,0,0.0,1387,True,True
+cic17,R0,2,DoS slowloris,4360,0,0.0,1436,True,True
+cic17,R0,2,FTP-Patator,5955,0,0.0,1983,True,True
+cic17,R0,2,PortScan,119212,23415,0.1964147904573365,39718,False,False
+cic17,R0,2,SSH-Patator,4478,0,0.0,1419,True,True
+cic17,R0,2,Web Attack - Brute Force,1117,0,0.0,390,True,True
+cic17,R0,2,Web Attack - XSS,498,0,0.0,154,True,True
+cic17,R0,3,Bot,1456,1456,1.0,510,False,False
+cic17,R0,3,DDoS,96295,0,0.0,31732,True,True
+cic17,R0,3,DoS Hulk,173414,0,0.0,57659,True,True
+cic17,R0,3,DoS Slowhttptest,4120,0,0.0,1379,True,True
+cic17,R0,3,DoS slowloris,4340,0,0.0,1456,True,True
+cic17,R0,3,FTP-Patator,5989,0,0.0,1949,True,True
+cic17,R0,3,PortScan,119491,250,0.0020922077813391804,39439,False,False
+cic17,R0,3,SSH-Patator,4367,0,0.0,1530,True,True
+cic17,R0,3,Web Attack - Brute Force,1106,0,0.0,401,True,True
+cic17,R0,3,Web Attack - XSS,489,0,0.0,163,True,True
+cic17,R0,4,Bot,1484,2,0.0013477088948787063,482,False,True
+cic17,R0,4,DDoS,95843,0,0.0,32184,True,True
+cic17,R0,4,DoS Hulk,173515,0,0.0,57558,True,True
+cic17,R0,4,DoS Slowhttptest,4106,0,0.0,1393,True,True
+cic17,R0,4,DoS slowloris,4408,0,0.0,1388,True,True
+cic17,R0,4,FTP-Patator,5997,0,0.0,1941,True,True
+cic17,R0,4,PortScan,119292,0,0.0,39638,True,True
+cic17,R0,4,SSH-Patator,4390,0,0.0,1507,True,True
+cic17,R0,4,Web Attack - Brute Force,1123,0,0.0,384,True,True
+cic17,R0,4,Web Attack - XSS,484,0,0.0,168,True,True
+cic17,R2,0,Bot,1340,1070,0.7985074626865671,611,False,False
+cic17,R2,0,DDoS,0,0,,31954,True,True
+cic17,R2,0,DoS Hulk,144627,0,0.0,61860,True,True
+cic17,R2,0,DoS Slowhttptest,4144,0,0.0,1355,True,True
+cic17,R2,0,DoS slowloris,4635,0,0.0,915,True,True
+cic17,R2,0,FTP-Patator,3958,0,0.0,3074,True,True
+cic17,R2,0,PortScan,132608,0,0.0,18110,True,True
+cic17,R2,0,SSH-Patator,3293,0,0.0,2087,True,True
+cic17,R2,0,Web Attack - Brute Force,1113,0,0.0,390,True,True
+cic17,R2,0,Web Attack - XSS,482,0,0.0,168,True,True
+cic17,R2,1,Bot,1474,0,0.0,474,True,True
+cic17,R2,1,DDoS,0,0,,31054,True,True
+cic17,R2,1,DoS Hulk,144482,144482,1.0,61881,False,False
+cic17,R2,1,DoS Slowhttptest,3854,3854,1.0,582,False,False
+cic17,R2,1,DoS slowloris,4090,4085,0.9987775061124694,1289,False,False
+cic17,R2,1,FTP-Patator,6382,0,0.0,1295,True,True
+cic17,R2,1,PortScan,104181,0,0.0,45712,True,True
+cic17,R2,1,SSH-Patator,4537,0,0.0,978,True,True
+cic17,R2,1,Web Attack - Brute Force,1301,0,0.0,203,True,True
+cic17,R2,1,Web Attack - XSS,500,0,0.0,152,True,True
+cic17,R2,2,Bot,1392,1095,0.7866379310344828,560,False,False
+cic17,R2,2,DDoS,0,0,,31054,True,True
+cic17,R2,2,DoS Hulk,144482,0,0.0,61881,True,True
+cic17,R2,2,DoS Slowhttptest,1838,0,0.0,1640,True,True
+cic17,R2,2,DoS slowloris,2986,0,0.0,2484,True,True
+cic17,R2,2,FTP-Patator,4597,0,0.0,2440,True,True
+cic17,R2,2,PortScan,131209,0,0.0,18102,True,True
+cic17,R2,2,SSH-Patator,4637,0,0.0,906,True,True
+cic17,R2,2,Web Attack - Brute Force,1413,0,0.0,93,True,True
+cic17,R2,2,Web Attack - XSS,426,0,0.0,222,True,True
+cic17,R2,3,Bot,1435,0,0.0,518,True,True
+cic17,R2,3,DDoS,0,0,,33541,True,True
+cic17,R2,3,DoS Hulk,173015,0,0.0,47735,True,True
+cic17,R2,3,DoS Slowhttptest,4262,0,0.0,1174,True,True
+cic17,R2,3,DoS slowloris,2986,0,0.0,2484,True,True
+cic17,R2,3,FTP-Patator,6098,0,0.0,1307,True,True
+cic17,R2,3,PortScan,91474,0,0.0,54648,True,True
+cic17,R2,3,SSH-Patator,4056,0,0.0,1469,True,True
+cic17,R2,3,Web Attack - Brute Force,1164,0,0.0,335,True,True
+cic17,R2,3,Web Attack - XSS,598,65,0.10869565217391304,54,False,True
+cic17,R2,4,Bot,1454,0,0.0,502,True,True
+cic17,R2,4,DDoS,0,0,,39567,True,True
+cic17,R2,4,DoS Hulk,173015,0,0.0,47735,True,True
+cic17,R2,4,DoS Slowhttptest,4144,0,0.0,1228,True,True
+cic17,R2,4,DoS slowloris,4336,0,0.0,1253,True,True
+cic17,R2,4,FTP-Patator,5675,0,0.0,1627,True,True
+cic17,R2,4,PortScan,119176,0,0.0,18059,True,True
+cic17,R2,4,SSH-Patator,4838,0,0.0,786,True,True
+cic17,R2,4,Web Attack - Brute Force,1311,1311,1.0,196,False,False
+cic17,R2,4,Web Attack - XSS,500,500,1.0,152,False,False
+unsw,R0,0,Analysis,1953,450,0.2304147465437788,724,False,False
+unsw,R0,0,Backdoor,1751,492,0.28098229583095374,578,False,False
+unsw,R0,0,DoS,12191,3729,0.3058813879091133,4162,False,False
+unsw,R0,0,Exploits,33249,8428,0.2534813077085025,11276,False,False
+unsw,R0,0,Fuzzers,18202,3672,0.2017360729590155,6044,False,False
+unsw,R0,0,Generic,161534,41589,0.25746282516374264,53947,False,False
+unsw,R0,0,Reconnaissance,10486,2598,0.24775891665077246,3500,False,False
+unsw,R0,0,Shellcode,1120,241,0.21517857142857144,391,False,False
+unsw,R0,0,Worms,128,30,0.234375,46,False,True
+unsw,R0,1,Analysis,2070,475,0.22946859903381642,607,False,False
+unsw,R0,1,Backdoor,1735,283,0.16311239193083574,594,False,False
+unsw,R0,1,DoS,12129,3416,0.2816390469123588,4224,False,False
+unsw,R0,1,Exploits,33353,8464,0.2537702755374329,11171,False,False
+unsw,R0,1,Fuzzers,18159,3631,0.19995594471061182,6087,False,False
+unsw,R0,1,Generic,161812,22970,0.14195486119694462,53669,False,False
+unsw,R0,1,Reconnaissance,10555,2390,0.22643297015632402,3432,False,False
+unsw,R0,1,Shellcode,1147,249,0.21708805579773321,364,False,False
+unsw,R0,1,Worms,132,32,0.24242424242424243,42,False,True
+unsw,R0,2,Analysis,2032,468,0.23031496062992127,645,False,False
+unsw,R0,2,Backdoor,1740,480,0.27586206896551724,589,False,False
+unsw,R0,2,DoS,12314,3800,0.30859184667857725,4039,False,False
+unsw,R0,2,Exploits,33356,8691,0.2605528240796259,11169,False,False
+unsw,R0,2,Fuzzers,18134,4046,0.2231167971765744,6112,False,False
+unsw,R0,2,Generic,161624,37204,0.2301885858535861,53857,False,False
+unsw,R0,2,Reconnaissance,10528,2779,0.26396276595744683,3459,False,False
+unsw,R0,2,Shellcode,1116,269,0.2410394265232975,395,False,False
+unsw,R0,2,Worms,127,38,0.2992125984251969,47,False,True
+unsw,R0,3,Analysis,2043,331,0.16201664219285364,634,False,False
+unsw,R0,3,Backdoor,1781,317,0.17798989331836046,548,False,False
+unsw,R0,3,DoS,12251,2499,0.2039833482980981,4102,False,False
+unsw,R0,3,Exploits,33322,7159,0.21484304663585618,11203,False,False
+unsw,R0,3,Fuzzers,18211,4184,0.22975124924496185,6035,False,False
+unsw,R0,3,Generic,161399,36877,0.22848344785283675,54082,False,False
+unsw,R0,3,Reconnaissance,10468,2646,0.2527703477264043,3519,False,False
+unsw,R0,3,Shellcode,1142,279,0.24430823117338005,369,False,False
+unsw,R0,3,Worms,137,34,0.24817518248175183,37,False,True
+unsw,R0,4,Analysis,2009,517,0.2573419611747138,668,False,False
+unsw,R0,4,Backdoor,1744,506,0.2901376146788991,585,False,False
+unsw,R0,4,DoS,12317,3598,0.2921165868312089,4036,False,False
+unsw,R0,4,Exploits,33305,8944,0.2685482660261222,11220,False,False
+unsw,R0,4,Fuzzers,18210,3941,0.21641954969796814,6036,False,False
+unsw,R0,4,Generic,161224,46616,0.28913809358408177,54257,False,False
+unsw,R0,4,Reconnaissance,10478,2775,0.2648406184386333,3509,False,False
+unsw,R0,4,Shellcode,1122,275,0.24509803921568626,389,False,False
+unsw,R0,4,Worms,134,34,0.2537313432835821,40,False,True
+unsw,R2,0,Analysis,1508,609,0.40384615384615385,669,False,False
+unsw,R2,0,Backdoor,1375,619,0.4501818181818182,498,False,False
+unsw,R2,0,DoS,10542,4515,0.42828685258964144,3577,False,False
+unsw,R2,0,Exploits,27043,9897,0.36597271012831417,9858,False,False
+unsw,R2,0,Fuzzers,13984,4170,0.2981979405034325,5606,False,False
+unsw,R2,0,Generic,109875,46971,0.4274948805460751,61379,False,False
+unsw,R2,0,Reconnaissance,8345,2940,0.35230677052127024,3283,False,False
+unsw,R2,0,Shellcode,887,270,0.3043968432919955,372,False,False
+unsw,R2,0,Worms,100,32,0.32,41,False,True
+unsw,R2,1,Analysis,1329,308,0.23175319789315274,683,False,False
+unsw,R2,1,Backdoor,1121,66,0.058876003568242644,536,False,True
+unsw,R2,1,DoS,9110,2082,0.22854006586169046,3732,False,False
+unsw,R2,1,Exploits,26549,6040,0.22750386078571697,10014,False,False
+unsw,R2,1,Fuzzers,13911,2648,0.1903529580907196,5876,False,False
+unsw,R2,1,Generic,110916,13570,0.12234483753471095,56567,False,False
+unsw,R2,1,Reconnaissance,8226,1521,0.18490153172866522,3342,False,False
+unsw,R2,1,Shellcode,886,160,0.18058690744920994,377,False,False
+unsw,R2,1,Worms,105,21,0.2,38,False,True
+unsw,R2,2,Analysis,1388,447,0.32204610951008644,627,False,False
+unsw,R2,2,Backdoor,1093,353,0.322964318389753,562,False,False
+unsw,R2,2,DoS,8646,2398,0.27735368956743,4104,False,False
+unsw,R2,2,Exploits,26081,7638,0.29285686898508495,10597,False,False
+unsw,R2,2,Fuzzers,13952,4001,0.28676892201834864,5741,False,False
+unsw,R2,2,Generic,132588,50067,0.37761335867499324,45056,False,False
+unsw,R2,2,Reconnaissance,7814,2330,0.29818274891220886,3772,False,False
+unsw,R2,2,Shellcode,861,254,0.29500580720092917,378,False,False
+unsw,R2,2,Worms,99,28,0.2828282828282828,43,False,True
+unsw,R2,3,Analysis,1500,425,0.2833333333333333,628,False,False
+unsw,R2,3,Backdoor,1165,349,0.2995708154506438,589,False,False
+unsw,R2,3,DoS,7782,2891,0.3714983294782832,4365,False,False
+unsw,R2,3,Exploits,23744,7340,0.30913072776280326,11551,False,False
+unsw,R2,3,Fuzzers,13489,3575,0.26503076580917784,5861,False,False
+unsw,R2,3,Generic,126017,49295,0.3911773808295706,53878,False,False
+unsw,R2,3,Reconnaissance,7737,2639,0.34108827710999096,3457,False,False
+unsw,R2,3,Shellcode,857,255,0.2975495915985998,384,False,False
+unsw,R2,3,Worms,104,34,0.3269230769230769,35,False,True
+unsw,R2,4,Analysis,1508,677,0.4489389920424403,561,False,False
+unsw,R2,4,Backdoor,1244,349,0.2805466237942122,491,False,False
+unsw,R2,4,DoS,9854,3863,0.39202354373858334,3507,False,False
+unsw,R2,4,Exploits,26738,10200,0.38147954222454933,10290,False,False
+unsw,R2,4,Fuzzers,13396,3895,0.29075843535383694,6609,False,False
+unsw,R2,4,Generic,122391,56055,0.4579993626982376,53327,False,False
+unsw,R2,4,Reconnaissance,7873,2513,0.319192175790677,3663,False,False
+unsw,R2,4,Shellcode,871,249,0.28587830080367393,378,False,False
+unsw,R2,4,Worms,100,33,0.33,45,False,True

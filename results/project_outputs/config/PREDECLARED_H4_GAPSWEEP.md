@@ -1,0 +1,7 @@
+# Pre-declared hypothesis H4 (Paper 17) - written before any GAPSWEEP result
+written Fri Nov 13 16:31:28 2026 | p17-v2.1 | script sha256 e3d4ca36d5097c4616fae88364e859239be0a5b0245c42fa3fb6ff4079dc50fb
+
+- 2026-11-13 | USER-APPROVED 13 Nov 2026 12:05 IST (Phase 0 review, decision 5); written BEFORE any GAPSWEEP/FULL result | reframe to honest null on overlap + temporal-gap dose-response; target Q2 (JNCA / Computer Networks) | H1 (overlap) kept as pre-declared and additionally reported as a TOST equivalence null: per-seed predicted gain (slope x R1_k1 overlap) within +/-0.02 (90% CI). NEW pre-declared H4 (temporal gap): per (dataset, model) and seed, OLS slope of macro-F1 on log10(median train-test gap, s) across R2 block sizes {60, 300, 900, 1800, 3600} s; PASS if the CNN-LSTM mean slope has a 95% t-CI entirely < 0 on >= 2 datasets (CICIDS-2017, UNSW-NB15), 5 seeds; LightGBM slope and the CNN-LSTM - LightGBM slope difference are secondary/descriptive. Median gap = median over test windows of the time from the window's last flow to the nearest training flow (overlap_stats). New mode GAPSWEEP; FULL block_sweep set to the same 5 sizes, both datasets, all seeds.
+- 2026-11-13 | v2.1 build note | implementation | universe for every block size = the block_s=300 universe (same as the ladder); test prevalence, test families and R2 family-share deviation are logged per block size because large blocks can change the test attack mix
+
+GATES: H4_GAP_BLOCKS=[60, 300, 900, 1800, 3600], H4_GAP_MIN_DATASETS=2, H4_MIN_SEEDS=5, H1_TOST_MARGIN=0.02

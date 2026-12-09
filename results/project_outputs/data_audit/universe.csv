@@ -1,0 +1,41 @@
+dataset,family,flows,blocks,days,attack,in_universe
+cic17,BENIGN,2273097,492,5,False,True
+cic17,Bot,1966,37,1,True,True
+cic17,DDoS,128027,5,1,True,True
+cic17,DoS GoldenEye,10293,3,1,True,False
+cic17,DoS Hulk,231073,6,1,True,True
+cic17,DoS Slowhttptest,5499,6,1,True,True
+cic17,DoS slowloris,5796,7,1,True,True
+cic17,FTP-Patator,7938,15,1,True,True
+cic17,Heartbleed,11,5,1,True,False
+cic17,Infiltration,36,15,1,True,False
+cic17,PortScan,158930,12,1,True,True
+cic17,SSH-Patator,5897,13,1,True,True
+cic17,Web Attack - Brute Force,1507,10,1,True,True
+cic17,Web Attack - Sql Injection,21,1,1,True,False
+cic17,Web Attack - XSS,652,5,1,True,True
+cic17c,BENIGN,1666837,493,5,False,True
+cic17c,Bot,738,15,1,True,True
+cic17c,DDoS,95123,5,1,True,True
+cic17c,DoS GoldenEye,7567,3,1,True,False
+cic17c,DoS Hulk,158469,4,1,True,True
+cic17c,DoS Slowhttptest,1742,5,1,True,True
+cic17c,DoS slowloris,4001,5,1,True,True
+cic17c,FTP-Patator,3973,14,1,True,True
+cic17c,Heartbleed,11,5,1,True,False
+cic17c,Infiltration,32,14,1,True,False
+cic17c,PortScan,159151,13,1,True,True
+cic17c,SSH-Patator,2980,14,1,True,True
+cic17c,Web Attack - Brute Force,151,10,1,True,True
+cic17c,Web Attack - Sql Injection,12,1,1,True,False
+cic17c,Web Attack - XSS,27,5,1,True,False
+unsw,Analysis,2677,82,3,True,True
+unsw,Backdoor,2329,153,3,True,True
+unsw,DoS,16353,165,3,True,True
+unsw,Exploits,44525,165,3,True,True
+unsw,Fuzzers,24246,163,3,True,True
+unsw,Generic,215481,165,3,True,True
+unsw,Normal,2218764,292,3,False,True
+unsw,Reconnaissance,13987,165,3,True,True
+unsw,Shellcode,1511,163,3,True,True
+unsw,Worms,174,108,3,True,True

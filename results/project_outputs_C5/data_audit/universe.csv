@@ -1,0 +1,11 @@
+dataset,family,flows,blocks,days,attack,in_universe
+unsw,Analysis,2677,82,3,True,True
+unsw,Backdoor,2329,153,3,True,True
+unsw,DoS,16353,165,3,True,True
+unsw,Exploits,44525,165,3,True,True
+unsw,Fuzzers,24246,163,3,True,True
+unsw,Generic,215481,165,3,True,True
+unsw,Normal,2218764,292,3,False,True
+unsw,Reconnaissance,13987,165,3,True,True
+unsw,Shellcode,1511,163,3,True,True
+unsw,Worms,174,108,3,True,True

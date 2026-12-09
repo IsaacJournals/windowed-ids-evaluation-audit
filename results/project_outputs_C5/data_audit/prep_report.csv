@@ -1,0 +1,4 @@
+dataset,available,flows,features,days,attack_frac,families,t_monotone,route
+cic17,True,2830743,78,5,0.197,15,True,HF mirror https://huggingface.co/datasets/bencorn/CICIDS2017/resolve/main/csvs/GeneratedLabelledFlows.zip (284 MB; UNB CIC original behind a form at https://www.unb.ca/cic/datasets/ids-2017.html)
+cic17c,True,2100814,77,5,0.2066,15,True,https://intrusion-detection.distrinet-research.be/WTMC2021/tools_datasets.html (page parsed for CSV/ZIP links) or manual drop MI10_P17/manual/cic17c/
+unsw,True,2540047,42,3,0.1265,10,True,Kaggle mrwellsdavid/unsw-nb15 (UNSW-NB15_1..4.csv) or UNSW SharePoint via https://research.unsw.edu.au/projects/unsw-nb15-dataset (manual drop MI10_P17/manual/unsw/)

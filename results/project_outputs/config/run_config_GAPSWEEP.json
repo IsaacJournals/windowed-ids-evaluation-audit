@@ -1,0 +1,140 @@
+{
+ "MODE": "GAPSWEEP",
+ "MODEL_VERSION": "p17-v2.2",
+ "P": {
+  "rungs": [
+   "R0g",
+   "R0",
+   "R1_k1",
+   "R1_k5",
+   "R1_k20",
+   "R1_k100",
+   "R1_k1000",
+   "R2",
+   "R3"
+  ],
+  "sec_rungs": [
+   "R0",
+   "R1_k1",
+   "R2"
+  ],
+  "purge_s": 60,
+  "purge_flows": 10,
+  "smote_cap": 300000,
+  "datasets": [
+   "cic17",
+   "unsw"
+  ],
+  "models": [
+   "cnn_lstm",
+   "lgbm_flow"
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "models2": [],
+  "rule_rungs": [],
+  "epochs": 8,
+  "patience": 3,
+  "cap_train": 200000,
+  "cap_test": 200000,
+  "block_s": 300,
+  "block_sweep": [
+   60,
+   300,
+   900,
+   1800,
+   3600
+  ],
+  "sweep_ds": [
+   "cic17",
+   "unsw"
+  ],
+  "sweep_all_seeds": true,
+  "fact_ds": [],
+  "fact_rungs": [],
+  "fact_models": [],
+  "smote": [
+   "off"
+  ],
+  "gbdt_trees": 300,
+  "lat_n": 0,
+  "boot": 0
+ },
+ "GATES": {
+  "H1_GAIN_MIN": 0.02,
+  "H1_MIN_DATASETS": 2,
+  "H2_MARGIN": 0.01,
+  "H3_MARGIN": 0.01,
+  "MIN_SEEDS_TOST": 5,
+  "D2_EFFECT_MIN": 0.005,
+  "D4_E2E_FACTOR": 1.5,
+  "D5_FPR_FACTOR": 2.0,
+  "UNIV_MIN_FLOWS": 100,
+  "UNIV_MIN_BLOCKS": 4,
+  "SHARE_LO": 0.1,
+  "SHARE_HI": 0.4,
+  "ALPHA_FAMILY": 0.05,
+  "H1_TOST_MARGIN": 0.02,
+  "H4_GAP_BLOCKS": [
+   60,
+   300,
+   900,
+   1800,
+   3600
+  ],
+  "H4_GAP_MIN_DATASETS": 2,
+  "H4_MIN_SEEDS": 5
+ },
+ "GATE_CHANGELOG": [
+  [
+   "2026-11-12",
+   "Stage 1 design approved by user",
+   "design",
+   "H1 R1-R3 >= 0.10; H2/H3 'CI includes 0'; NetFlow-v2 cross-dataset"
+  ],
+  [
+   "2026-11-12",
+   "red-team MUST-FIX (binding brief update 09:50 IST)",
+   "red team",
+   "H1 -> dose-response slope with attack mix fixed; H2/H3 -> TOST, >= 5 seeds; day-held-out -> separate descriptive rung (P18 scope); NetFlow cross-dataset dropped; two window-labelling rules; fit-before-split rung R0g"
+  ],
+  [
+   "2026-11-12",
+   "notebook build",
+   "build agent",
+   "all gates provisional; PHASE0 pending"
+  ],
+  [
+   "2026-11-13",
+   "USER-APPROVED 13 Nov 2026 12:05 IST (Phase 0 review, decision 5); written BEFORE any GAPSWEEP/FULL result",
+   "reframe to honest null on overlap + temporal-gap dose-response; target Q2 (JNCA / Computer Networks)",
+   "H1 (overlap) kept as pre-declared and additionally reported as a TOST equivalence null: per-seed predicted gain (slope x R1_k1 overlap) within +/-0.02 (90% CI). NEW pre-declared H4 (temporal gap): per (dataset, model) and seed, OLS slope of macro-F1 on log10(median train-test gap, s) across R2 block sizes {60, 300, 900, 1800, 3600} s; PASS if the CNN-LSTM mean slope has a 95% t-CI entirely < 0 on >= 2 datasets (CICIDS-2017, UNSW-NB15), 5 seeds; LightGBM slope and the CNN-LSTM - LightGBM slope difference are secondary/descriptive. Median gap = median over test windows of the time from the window's last flow to the nearest training flow (overlap_stats). New mode GAPSWEEP; FULL block_sweep set to the same 5 sizes, both datasets, all seeds."
+  ],
+  [
+   "2026-11-13",
+   "v2.1 build note",
+   "implementation",
+   "universe for every block size = the block_s=300 universe (same as the ladder); test prevalence, test families and R2 family-share deviation are logged per block size because large blocks can change the test attack mix"
+  ],
+  [
+   "2026-11-13",
+   "v2.2 bug-fix note (NO gate, hypothesis, threshold, seed, block size or design change)",
+   "implementation / FAILED_PATHS",
+   "job_76 GAPSWEEP crashed (roc_auc_score: Input contains NaN) because test windows outside the training min-max range are scaled far beyond fp16 range and overflow under CUDA autocast; predict_dl now recomputes non-finite rows in fp32 (finite rows unchanged); metrics() no longer crashes on residual non-finite predictions: it logs the count, sets the primary metrics to NaN, keeps finite-subset values as fs_* columns and flags the row (nonfinite_preds). Diagnostics added per row: fp32_fallback_rows, test_absmax_scaled, test_nonfinite_inputs. See P17_FAILED_PATHS.md."
+  ]
+ ],
+ "datasets": {
+  "date": "pending Step 6a",
+  "by": "user",
+  "datasets": [
+   "CICIDS-2017 GeneratedLabelledFlows (UNB CIC; HF mirror bencorn/CICIDS2017)",
+   "CICIDS-2017 corrected (Engelen et al. 2021, WTMC-2021) \u2014 route to confirm",
+   "UNSW-NB15 CSV 1-4 with Stime (UNSW; Kaggle mrwellsdavid/unsw-nb15)"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+dataset,rung,model,smote,macro_f1_window_smote,macro_f1_off,diff_window_minus_off,ci_lo,ci_hi,n_seeds,source
+cic17,R0,cnn_lstm,window,0.9793527213228996,0.9792983718256387,5.434949726090821e-05,-0.04478662609649964,0.03950715515813885,5,"saved FULL window-SMOTE arm (CNN-LSTM, cic17 and unsw, R0 and R2); no new GPU arm"
+cic17,R2,cnn_lstm,window,0.9619918154152567,0.960030995937745,0.0019608194775117215,-0.07473431488566346,0.08950387159509773,5,"saved FULL window-SMOTE arm (CNN-LSTM, cic17 and unsw, R0 and R2); no new GPU arm"
+unsw,R0,cnn_lstm,window,0.9729711402699138,0.9745313229075695,-0.0015601826376556494,-0.00584008067483948,0.00289827175237954,5,"saved FULL window-SMOTE arm (CNN-LSTM, cic17 and unsw, R0 and R2); no new GPU arm"
+unsw,R2,cnn_lstm,window,0.976192832640557,0.9713298213228047,0.004863011317752242,-0.0012891683980817425,0.01122824932708953,5,"saved FULL window-SMOTE arm (CNN-LSTM, cic17 and unsw, R0 and R2); no new GPU arm"

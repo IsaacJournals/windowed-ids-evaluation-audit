@@ -1,0 +1,105 @@
+dataset,model,rung,family,n,benign,seen_in_R3_train,rate,metric
+cic17,cnn_lstm,R2,BENIGN,249366,True,True,0.9689813366697946,specificity
+cic17,cnn_lstm,R2,Bot,259,False,False,0.25096525096525096,recall
+cic17,cnn_lstm,R2,DDoS,13460,False,False,0.9980683506686479,recall
+cic17,cnn_lstm,R2,DoS Hulk,25930,False,True,0.9993443887389124,recall
+cic17,cnn_lstm,R2,DoS Slowhttptest,567,False,True,0.9453262786596119,recall
+cic17,cnn_lstm,R2,DoS slowloris,385,False,True,0.9012987012987013,recall
+cic17,cnn_lstm,R2,FTP-Patator,1291,False,True,0.9527498063516654,recall
+cic17,cnn_lstm,R2,PortScan,7643,False,False,0.9897945832788172,recall
+cic17,cnn_lstm,R2,SSH-Patator,860,False,True,0.95,recall
+cic17,cnn_lstm,R2,Web Attack - Brute Force,168,False,False,0.5119047619047619,recall
+cic17,cnn_lstm,R2,Web Attack - XSS,71,False,False,0.5352112676056338,recall
+cic17,cnn_lstm,R3,BENIGN,224743,True,True,0.9836924843042942,specificity
+cic17,cnn_lstm,R3,Bot,524,False,False,0.02862595419847328,recall
+cic17,cnn_lstm,R3,DDoS,33110,False,False,0.9988221081244337,recall
+cic17,cnn_lstm,R3,PortScan,41055,False,False,0.46725124832541715,recall
+cic17,cnn_lstm,R3,Web Attack - Brute Force,389,False,False,0.002570694087403599,recall
+cic17,cnn_lstm,R3,Web Attack - XSS,179,False,False,0.0,recall
+cic17,lgbm_flow,R2,BENIGN,249366,True,True,0.9975938981256467,specificity
+cic17,lgbm_flow,R2,Bot,259,False,False,0.7683397683397684,recall
+cic17,lgbm_flow,R2,DDoS,13460,False,False,0.5484398216939079,recall
+cic17,lgbm_flow,R2,DoS Hulk,25930,False,True,0.9996529116853066,recall
+cic17,lgbm_flow,R2,DoS Slowhttptest,567,False,True,0.783068783068783,recall
+cic17,lgbm_flow,R2,DoS slowloris,385,False,True,0.8571428571428571,recall
+cic17,lgbm_flow,R2,FTP-Patator,1291,False,True,0.9992254066615027,recall
+cic17,lgbm_flow,R2,PortScan,7643,False,False,0.9943739369357583,recall
+cic17,lgbm_flow,R2,SSH-Patator,860,False,True,0.9790697674418605,recall
+cic17,lgbm_flow,R2,Web Attack - Brute Force,168,False,False,0.8928571428571429,recall
+cic17,lgbm_flow,R2,Web Attack - XSS,71,False,False,0.9577464788732394,recall
+cic17,lgbm_flow,R3,BENIGN,224743,True,True,0.9997775236603588,specificity
+cic17,lgbm_flow,R3,Bot,524,False,False,0.0,recall
+cic17,lgbm_flow,R3,DDoS,33110,False,False,0.17100573844759892,recall
+cic17,lgbm_flow,R3,PortScan,41055,False,False,0.002021678236511996,recall
+cic17,lgbm_flow,R3,Web Attack - Brute Force,389,False,False,0.028277634961439587,recall
+cic17,lgbm_flow,R3,Web Attack - XSS,179,False,False,0.0446927374301676,recall
+cic17c,cnn_lstm,R2,BENIGN,247516,True,True,0.9970749365697571,specificity
+cic17c,cnn_lstm,R2,Bot,143,False,False,0.23776223776223776,recall
+cic17c,cnn_lstm,R2,DDoS,14241,False,False,0.9877115371111579,recall
+cic17c,cnn_lstm,R2,DoS Hulk,26110,False,True,0.9994638069705094,recall
+cic17c,cnn_lstm,R2,DoS Slowhttptest,142,False,True,0.31690140845070425,recall
+cic17c,cnn_lstm,R2,DoS slowloris,263,False,True,0.7376425855513308,recall
+cic17c,cnn_lstm,R2,FTP-Patator,925,False,True,0.8962162162162162,recall
+cic17c,cnn_lstm,R2,PortScan,10034,False,False,0.9783735299980068,recall
+cic17c,cnn_lstm,R2,SSH-Patator,604,False,True,0.9387417218543046,recall
+cic17c,cnn_lstm,R2,Web Attack - Brute Force,22,False,False,0.36363636363636365,recall
+cic17c,cnn_lstm,R3,BENIGN,216139,True,True,0.9918247053979152,specificity
+cic17c,cnn_lstm,R3,Bot,245,False,False,0.0,recall
+cic17c,cnn_lstm,R3,DDoS,31168,False,False,0.9958611396303901,recall
+cic17c,cnn_lstm,R3,PortScan,52397,False,False,0.07475618833139303,recall
+cic17c,cnn_lstm,R3,Web Attack - Brute Force,51,False,False,0.47058823529411764,recall
+cic17c,lgbm_flow,R2,BENIGN,247516,True,True,0.9965860792837635,specificity
+cic17c,lgbm_flow,R2,Bot,143,False,False,0.993006993006993,recall
+cic17c,lgbm_flow,R2,DDoS,14241,False,False,0.1898040867916579,recall
+cic17c,lgbm_flow,R2,DoS Hulk,26110,False,True,0.9998851014936806,recall
+cic17c,lgbm_flow,R2,DoS Slowhttptest,142,False,True,0.31690140845070425,recall
+cic17c,lgbm_flow,R2,DoS slowloris,263,False,True,0.9049429657794676,recall
+cic17c,lgbm_flow,R2,FTP-Patator,925,False,True,1.0,recall
+cic17c,lgbm_flow,R2,PortScan,10034,False,False,0.9776759019334264,recall
+cic17c,lgbm_flow,R2,SSH-Patator,604,False,True,0.9983443708609272,recall
+cic17c,lgbm_flow,R2,Web Attack - Brute Force,22,False,False,0.9545454545454546,recall
+cic17c,lgbm_flow,R3,BENIGN,216139,True,True,0.9999907466954135,specificity
+cic17c,lgbm_flow,R3,Bot,245,False,False,0.0,recall
+cic17c,lgbm_flow,R3,DDoS,31168,False,False,0.44539271047227924,recall
+cic17c,lgbm_flow,R3,PortScan,52397,False,False,0.0005152966772906846,recall
+cic17c,lgbm_flow,R3,Web Attack - Brute Force,51,False,False,0.0,recall
+unsw,cnn_lstm,R2,Analysis,296,False,True,0.9662162162162162,recall
+unsw,cnn_lstm,R2,Backdoor,234,False,True,0.9957264957264957,recall
+unsw,cnn_lstm,R2,DoS,1655,False,True,0.9981873111782478,recall
+unsw,cnn_lstm,R2,Exploits,4493,False,True,0.9991097262408191,recall
+unsw,cnn_lstm,R2,Fuzzers,2623,False,True,0.9904689287075867,recall
+unsw,cnn_lstm,R2,Generic,28567,False,True,0.999894983722477,recall
+unsw,cnn_lstm,R2,Normal,260368,True,True,0.9879017390769987,specificity
+unsw,cnn_lstm,R2,Reconnaissance,1571,False,True,0.9987269255251432,recall
+unsw,cnn_lstm,R2,Shellcode,176,False,True,1.0,recall
+unsw,cnn_lstm,R2,Worms,17,False,True,1.0,recall
+unsw,cnn_lstm,R3,Analysis,277,False,True,0.9855595667870036,recall
+unsw,cnn_lstm,R3,Backdoor,218,False,True,0.9862385321100917,recall
+unsw,cnn_lstm,R3,DoS,1951,False,True,0.9871860584315736,recall
+unsw,cnn_lstm,R3,Exploits,5107,False,True,0.9884472292931271,recall
+unsw,cnn_lstm,R3,Fuzzers,2466,False,True,0.9639091646390916,recall
+unsw,cnn_lstm,R3,Generic,26493,False,True,0.9958479598384479,recall
+unsw,cnn_lstm,R3,Normal,261659,True,True,0.9326795562162968,specificity
+unsw,cnn_lstm,R3,Reconnaissance,1630,False,True,0.9901840490797545,recall
+unsw,cnn_lstm,R3,Shellcode,171,False,True,0.9824561403508771,recall
+unsw,cnn_lstm,R3,Worms,28,False,True,1.0,recall
+unsw,lgbm_flow,R2,Analysis,296,False,True,0.7972972972972973,recall
+unsw,lgbm_flow,R2,Backdoor,234,False,True,1.0,recall
+unsw,lgbm_flow,R2,DoS,1655,False,True,0.9969788519637462,recall
+unsw,lgbm_flow,R2,Exploits,4493,False,True,0.996216336523481,recall
+unsw,lgbm_flow,R2,Fuzzers,2623,False,True,0.8330156309569196,recall
+unsw,lgbm_flow,R2,Generic,28567,False,True,0.999754962019113,recall
+unsw,lgbm_flow,R2,Normal,260368,True,True,0.9930022122534259,specificity
+unsw,lgbm_flow,R2,Reconnaissance,1571,False,True,1.0,recall
+unsw,lgbm_flow,R2,Shellcode,176,False,True,1.0,recall
+unsw,lgbm_flow,R2,Worms,17,False,True,1.0,recall
+unsw,lgbm_flow,R3,Analysis,277,False,True,0.9963898916967509,recall
+unsw,lgbm_flow,R3,Backdoor,218,False,True,0.981651376146789,recall
+unsw,lgbm_flow,R3,DoS,1951,False,True,0.9743721168631471,recall
+unsw,lgbm_flow,R3,Exploits,5107,False,True,0.9882514196201292,recall
+unsw,lgbm_flow,R3,Fuzzers,2466,False,True,0.9055150040551501,recall
+unsw,lgbm_flow,R3,Generic,26493,False,True,0.9995093043445439,recall
+unsw,lgbm_flow,R3,Normal,261659,True,True,0.9873423042968138,specificity
+unsw,lgbm_flow,R3,Reconnaissance,1630,False,True,0.9957055214723927,recall
+unsw,lgbm_flow,R3,Shellcode,171,False,True,1.0,recall
+unsw,lgbm_flow,R3,Worms,28,False,True,0.9642857142857143,recall

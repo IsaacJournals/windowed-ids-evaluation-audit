@@ -1,0 +1,31 @@
+rung,family,mean_windows_cic17,mean_windows_cic17c
+R2,Bot,225.6,94.2
+R2,DDoS,14268.0,15343.6
+R2,DoS Hulk,24025.0,21383.8
+R2,DoS Slowhttptest,507.2,218.2
+R2,DoS slowloris,722.0,394.6
+R2,FTP-Patator,836.4,617.2
+R2,PortScan,13349.0,27746.0
+R2,SSH-Patator,521.4,372.4
+R2,Web Attack - Brute Force,102.0,14.6
+R2,Web Attack - XSS,65.2,
+R0,Bot,208.6,104.0
+R0,DDoS,13702.2,13693.6
+R0,DoS Hulk,24639.6,22668.4
+R0,DoS Slowhttptest,591.0,252.6
+R0,DoS slowloris,620.4,576.8
+R0,FTP-Patator,851.8,569.0
+R0,PortScan,16950.8,22860.2
+R0,SSH-Patator,627.2,430.2
+R0,Web Attack - Brute Force,159.0,23.8
+R0,Web Attack - XSS,69.6,
+R1_k1,Bot,208.8,99.6
+R1_k1,DDoS,13661.2,13690.8
+R1_k1,DoS Hulk,24681.2,22659.0
+R1_k1,DoS Slowhttptest,582.2,251.6
+R1_k1,DoS slowloris,626.0,573.6
+R1_k1,FTP-Patator,847.4,584.2
+R1_k1,PortScan,16842.0,22875.8
+R1_k1,SSH-Patator,635.2,415.8
+R1_k1,Web Attack - Brute Force,158.4,25.2
+R1_k1,Web Attack - XSS,70.0,

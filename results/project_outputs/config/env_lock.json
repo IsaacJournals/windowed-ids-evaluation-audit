@@ -1,0 +1,12 @@
+{
+ "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+ "torch": "2.14.1+cu130",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "sklearn": "1.6.1",
+ "lightgbm": "4.6.0",
+ "xgboost": "3.4.1",
+ "device": "Tesla T4",
+ "cpu": "x86_64",
+ "cpu_count": 8
+}

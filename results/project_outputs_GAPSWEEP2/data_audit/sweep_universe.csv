@@ -1,0 +1,20 @@
+dataset,family,flows,blocks_60s,largest_block_share_60s,splittable_60s,blocks_300s,largest_block_share_300s,splittable_300s,blocks_900s,largest_block_share_900s,splittable_900s,blocks_1800s,largest_block_share_1800s,splittable_1800s,blocks_3600s,largest_block_share_3600s,splittable_3600s,in_sweep_universe
+cic17,Bot,1966,163,0.039,True,37,0.148,True,14,0.316,True,8,0.586,True,5,0.734,True,True
+cic17,DDoS,128027,21,0.064,True,5,0.262,True,3,0.754,True,2,0.814,True,2,0.814,True,True
+cic17,DoS Hulk,231073,21,0.077,True,6,0.268,True,2,0.793,True,1,1.0,False,1,1.0,False,False
+cic17,DoS Slowhttptest,5499,19,0.187,True,6,0.455,True,2,0.728,True,1,1.0,False,1,1.0,False,False
+cic17,DoS slowloris,5796,27,0.069,True,7,0.222,True,4,0.586,True,3,0.999,False,3,0.999,False,False
+cic17,FTP-Patator,7938,64,0.018,True,15,0.084,True,6,0.249,True,4,0.493,True,2,0.551,True,True
+cic17,PortScan,158930,27,0.279,True,12,0.586,True,7,0.871,True,5,0.871,True,3,0.873,True,True
+cic17,SSH-Patator,5897,63,0.019,True,13,0.084,True,5,0.249,True,3,0.494,True,2,0.716,True,True
+cic17,Web Attack - Brute Force,1507,44,0.028,True,10,0.13,True,4,0.39,True,3,0.772,True,2,0.969,False,False
+cic17,Web Attack - XSS,652,21,0.057,True,5,0.258,True,2,0.666,True,2,0.666,True,1,1.0,False,False
+unsw,Analysis,2677,173,0.085,True,82,0.146,True,44,0.173,True,26,0.173,True,15,0.173,True,True
+unsw,Backdoor,2329,410,0.098,True,153,0.168,True,57,0.201,True,29,0.203,True,15,0.211,True,True
+unsw,DoS,16353,799,0.09,True,165,0.123,True,57,0.127,True,29,0.134,True,15,0.147,True,True
+unsw,Exploits,44525,803,0.034,True,165,0.053,True,57,0.073,True,29,0.088,True,15,0.113,True,True
+unsw,Fuzzers,24246,701,0.022,True,163,0.041,True,57,0.058,True,29,0.07,True,15,0.128,True,True
+unsw,Generic,215481,798,0.015,True,165,0.032,True,57,0.071,True,29,0.101,True,15,0.2,True,True
+unsw,Reconnaissance,13987,802,0.028,True,165,0.042,True,57,0.052,True,29,0.07,True,15,0.103,True,True
+unsw,Shellcode,1511,667,0.005,True,163,0.013,True,56,0.026,True,29,0.044,True,15,0.079,True,True
+unsw,Worms,174,155,0.017,False,108,0.034,False,55,0.046,False,29,0.063,False,15,0.086,False,False
